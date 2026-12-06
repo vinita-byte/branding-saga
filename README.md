@@ -2,7 +2,7 @@
 
 A visual and verbal playbook for the 12 timeless brand archetypes.
 
-Live: https://branding-saga.vercel.app
+Live: https://www.archetype.whattheweb.co.in
 
 Each archetype page covers visual identity (key visual, palette, typography, shapes, textures, motion) and verbal identity (desire, fear, voice, word bank, taglines, hooks, post ideas).
 

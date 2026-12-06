@@ -32,4 +32,4 @@ Allow: /
 User-agent: CCBot
 Allow: /
 
-Sitemap: https://branding-saga.vercel.app/sitemap.xml
+Sitemap: https://www.archetype.whattheweb.co.in/sitemap.xml

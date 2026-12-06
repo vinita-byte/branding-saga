@@ -16,7 +16,7 @@ const here = path.dirname(fileURLToPath(import.meta.url))
 const args = Object.fromEntries(
   process.argv.slice(2).reduce((acc, a, i, all) => (a.startsWith('--') ? [...acc, [a.slice(2), all[i + 1]]] : acc), []),
 )
-const BASE = (args.base || process.env.EVAL_BASE_URL || 'https://branding-saga.vercel.app').replace(/\/$/, '')
+const BASE = (args.base || process.env.EVAL_BASE_URL || 'https://www.archetype.whattheweb.co.in').replace(/\/$/, '')
 const RUNS = Number(args.runs || 3)
 const ONLY = args.only ? new Set(args.only.split(',').map(Number)) : null
 const PASS_SCORE = 4

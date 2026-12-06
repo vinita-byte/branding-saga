@@ -36,7 +36,7 @@ export type Archetype = {
 };
 
 export const GROUPS: Group[] = ["Independence", "Mastery", "Belonging", "Stability"];
-export const SITE_URL = "https://branding-saga.vercel.app";
+export const SITE_URL = "https://www.archetype.whattheweb.co.in";
 
 export const archetypes: Archetype[] = [
   {

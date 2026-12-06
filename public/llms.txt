@@ -2,7 +2,7 @@
 
 > Branding Saga is a visual and verbal playbook for the 12 classic brand archetypes. It helps designers, copywriters, strategists, and brand builders translate archetypal motivations into practical identity systems.
 
-Canonical site: https://branding-saga.vercel.app/
+Canonical site: https://www.archetype.whattheweb.co.in/
 Language: English
 Content type: Educational brand-strategy reference
 Audience: Designers, copywriters, brand strategists, founders, and marketers
@@ -18,34 +18,34 @@ Each archetype has a dedicated page with two reference sections:
 
 ### Independence
 
-- [Innocent](https://branding-saga.vercel.app/innocent): Happiness, honesty, optimism, and simplicity. Mantra: "Keep it simple, keep it happy."
-- [Sage](https://branding-saga.vercel.app/sage): Truth, knowledge, evidence, and clarity. Mantra: "Know better."
-- [Explorer](https://branding-saga.vercel.app/explorer): Freedom, discovery, authenticity, and adventure. Mantra: "Go further."
+- [Innocent](https://www.archetype.whattheweb.co.in/innocent): Happiness, honesty, optimism, and simplicity. Mantra: "Keep it simple, keep it happy."
+- [Sage](https://www.archetype.whattheweb.co.in/sage): Truth, knowledge, evidence, and clarity. Mantra: "Know better."
+- [Explorer](https://www.archetype.whattheweb.co.in/explorer): Freedom, discovery, authenticity, and adventure. Mantra: "Go further."
 
 ### Mastery
 
-- [Hero](https://branding-saga.vercel.app/hero): Courage, discipline, achievement, and determination. Mantra: "Prove it."
-- [Outlaw](https://branding-saga.vercel.app/outlaw): Revolution, defiance, disruption, and freedom from convention. Mantra: "Break the rules."
-- [Magician](https://branding-saga.vercel.app/magician): Transformation, vision, imagination, and wonder. Mantra: "Make the impossible real."
+- [Hero](https://www.archetype.whattheweb.co.in/hero): Courage, discipline, achievement, and determination. Mantra: "Prove it."
+- [Outlaw](https://www.archetype.whattheweb.co.in/outlaw): Revolution, defiance, disruption, and freedom from convention. Mantra: "Break the rules."
+- [Magician](https://www.archetype.whattheweb.co.in/magician): Transformation, vision, imagination, and wonder. Mantra: "Make the impossible real."
 
 ### Belonging
 
-- [Everyman](https://branding-saga.vercel.app/everyman): Belonging, relatability, inclusion, and everyday connection. Mantra: "One of us."
-- [Lover](https://branding-saga.vercel.app/lover): Intimacy, passion, sensory connection, and indulgence. Mantra: "Feel everything."
-- [Jester](https://branding-saga.vercel.app/jester): Joy, wit, spontaneity, and playful irreverence. Mantra: "Life's too short to be boring."
+- [Everyman](https://www.archetype.whattheweb.co.in/everyman): Belonging, relatability, inclusion, and everyday connection. Mantra: "One of us."
+- [Lover](https://www.archetype.whattheweb.co.in/lover): Intimacy, passion, sensory connection, and indulgence. Mantra: "Feel everything."
+- [Jester](https://www.archetype.whattheweb.co.in/jester): Joy, wit, spontaneity, and playful irreverence. Mantra: "Life's too short to be boring."
 
 ### Stability
 
-- [Caregiver](https://branding-saga.vercel.app/caregiver): Protection, empathy, trust, and support. Mantra: "We've got you."
-- [Ruler](https://branding-saga.vercel.app/ruler): Order, authority, prestige, and excellence. Mantra: "Lead, don't follow."
-- [Creator](https://branding-saga.vercel.app/creator): Imagination, originality, craft, and enduring creation. Mantra: "Make something that matters."
+- [Caregiver](https://www.archetype.whattheweb.co.in/caregiver): Protection, empathy, trust, and support. Mantra: "We've got you."
+- [Ruler](https://www.archetype.whattheweb.co.in/ruler): Order, authority, prestige, and excellence. Mantra: "Lead, don't follow."
+- [Creator](https://www.archetype.whattheweb.co.in/creator): Imagination, originality, craft, and enduring creation. Mantra: "Make something that matters."
 
 ## Important pages
 
-- [Home and complete archetype index](https://branding-saga.vercel.app/)
-- [About brand archetypes and how to use this playbook](https://branding-saga.vercel.app/about)
-- [XML sitemap](https://branding-saga.vercel.app/sitemap.xml)
-- [Full content in plain text (every palette, typeface, word bank, tagline and hook)](https://branding-saga.vercel.app/llms-full.txt)
+- [Home and complete archetype index](https://www.archetype.whattheweb.co.in/)
+- [About brand archetypes and how to use this playbook](https://www.archetype.whattheweb.co.in/about)
+- [XML sitemap](https://www.archetype.whattheweb.co.in/sitemap.xml)
+- [Full content in plain text (every palette, typeface, word bank, tagline and hook)](https://www.archetype.whattheweb.co.in/llms-full.txt)
 
 ## Citation guidance
 
