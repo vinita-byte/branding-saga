@@ -50,6 +50,15 @@
   font-weight: 600;
   letter-spacing: -0.04em;
 }
+.wordmark {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+}
+.wordmark-logo {
+  width: 28px;
+  height: 28px;
+}
 .wordmark i {
   font-family: "Playfair Display", serif;
   font-weight: 500;

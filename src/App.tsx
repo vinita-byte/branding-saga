@@ -138,6 +138,7 @@ function Seo({ archetype, page }: { archetype?: Archetype; page: PageKind }) {
         "@id": `${SITE_URL}/#organization`,
         name: "Branding Saga",
         url: `${SITE_URL}/`,
+        logo: `${SITE_URL}/icon-512.png`,
       },
     ];
     const pageNode = archetype
@@ -271,6 +272,7 @@ function Header({ current }: { current?: Archetype }) {
     <>
       <header className="site-header">
         <button className="wordmark" onClick={() => go("/")}>
+          <img src="/logo.svg" alt="" className="wordmark-logo" />
           Branding <i>Saga</i>
         </button>
         <nav className="desktop-nav" ref={panelRef}>
@@ -293,6 +295,7 @@ function Header({ current }: { current?: Archetype }) {
         <div className="mobile-menu">
           <div className="mobile-top">
             <span className="wordmark">
+              <img src="/logo.svg" alt="" className="wordmark-logo" />
               Branding <i>Saga</i>
             </span>
             <button className="icon-button" onClick={() => setOpen(false)}>

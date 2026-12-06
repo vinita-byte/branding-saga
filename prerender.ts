@@ -99,7 +99,11 @@ function renderPage(template: string, archetype: Archetype | undefined, page: Pa
     `<meta property="og:url" content="${canonical}">`,
     `<meta property="og:type" content="${archetype ? 'article' : 'website'}">`,
     `<meta property="og:site_name" content="Branding Saga">`,
-    `<meta name="twitter:card" content="summary">`,
+    `<meta property="og:image" content="${SITE_URL}/og-image.png">`,
+    `<meta property="og:image:width" content="1200">`,
+    `<meta property="og:image:height" content="630">`,
+    `<meta name="twitter:card" content="summary_large_image">`,
+    `<meta name="twitter:image" content="${SITE_URL}/og-image.png">`,
     // Hide the static copy until React replaces it, but keep it readable without JS.
     `<style>.prerender{opacity:0}</style><noscript><style>.prerender{opacity:1;max-width:760px;margin:0 auto;padding:24px;font-family:system-ui,sans-serif;line-height:1.6}</style></noscript>`,
   ].join('\n    ')
